@@ -1,0 +1,7 @@
+pressure: 10 GPa
+mode index used for A2u at Gamma: 8
+harmonic frequency (meV): 101.58125000
+linewidth (meV): 2.00699850e-08
+E_peak (eV): 0.10117000
+shift (meV): -0.41125000
+FWHM (meV): 2.51000000

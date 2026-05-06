@@ -1,0 +1,1 @@
+c-BN is thermodynamically the lowest-enthalpy phase over much of this pressure range. w-BN can nevertheless appear as a kinetic product along a transformation pathway, so the mode-driven analysis remains relevant for understanding pathway selectivity and metastable product formation rather than only equilibrium phase stability.

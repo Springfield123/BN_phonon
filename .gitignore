@@ -1,0 +1,15 @@
+*.save/
+_ph0/
+tmp*/
+dvscf*
+*.epb*
+*.epmat*
+*.ephmat*
+*.wfc*
+*.mix*
+*.igk*
+*.xml
+
+# Local/runtime clutter
+__pycache__/
+.ipynb_checkpoints/
